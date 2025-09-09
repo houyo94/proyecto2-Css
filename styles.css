@@ -1,0 +1,49 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+.navbar{
+    width: 100%;
+    background: #555;
+    overflow: auto;
+}
+
+.navbar{
+    float:left;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover{
+    background-color: rgb(8, 146, 114);
+}
+
+.active{
+    background-color: rgb(8, 146, 114);
+}
+
+i{
+    padding: 5px;
+}
+.responsive{
+    display: none;
+}
+
+@media (max-width:600px){
+    .responsive{
+        display: block;
+        float: right;
+        padding: 12px;
+    }
+
+    a{
+        display: none;
+    }
+}
+
+.introducion{
+    text-align: center;
+    margin: 0 15%;
+}
